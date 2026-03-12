@@ -1,0 +1,7 @@
+CREATE TABLE films (
+id INT AUTO_INCREMENT PRIMARY KEY,
+judul VARCHAR(100),
+genre VARCHAR(100),
+tahun_rilis INT,
+gambar VARCHAR(255)
+);
